@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.env
+*.pem
+data/*.csv
+artifacts/**/*.joblib
+artifacts/prediction_log.jsonl
+artifacts/predictions/
+.venv/
